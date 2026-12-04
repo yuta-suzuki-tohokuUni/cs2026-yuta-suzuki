@@ -8,3 +8,5 @@ __pycache__/
 # macOS and Windows
 .DS_Store
 Thumbs.db
+
+.venv/
